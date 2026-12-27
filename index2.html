@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Habitly - Habit Tracking Dashboard">
+  <title>Habitly | My Habits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#"><span class="brand-mark">✓</span> HABILITY</a>
+    <div class="today" id="today"></div>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="welcome">
+    <div>
+      <p class="eyebrow">YOUR DAILY ROUTINE</p>
+      <h1>Build Better Habits<span></span></h1>
+      <p class="subtitle">Small steps every day lead to big changes.</p>
+    </div>
+    <div class="date-pill">✦ Keep showing up</div>
+  </section>
+
+  <section class="stats">
+    <article class="stat-card">
+      <div class="stat-icon purple">✓</div>
+      <p class="stat-label">Done today</p>
+      <p class="stat-value" id="doneCount">0 <span>/ 0</span></p>
+      <div class="progress-track">
+        <span id="progressBar"></span>
+      </div>
+    </article>
+
+    <article class="stat-card">
+      <div class="stat-icon orange">🌱</div>
+      <p class="stat-label">Total Habits</p>
+      <p class="stat-value" id="totalHabits">0</p>
+      <p class="stat-note">Keep Growing Every Day!</p>
+    </article>
+
+    <article class="stat-card">
+      <div class="stat-icon teal">◷</div>
+      <p class="stat-label">Today's Progress</p>
+      <p class="stat-value" id="progressPercent">0<span>%</span></p>
+      <div class="progress-track teal-track">
+        <span id="percentBar"></span>
+      </div>
+    </article>
+  </section>
+
+  <section class="quote-card">
+    <p class="eyebrow">DAILY INSPIRATION</p>
+    <h3 id="quoteText">Loading...</h3>
+    <p id="quoteAuthor"></p>
+  </section>
+
+  <section class="habits-section">
+
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">MAKE TODAY COUNT</p>
+        <h2>My Habits</h2>
+      </div>
+      <span class="habit-count" id="habitCount"> 0 HABITS</span>
+    </div>
+
+    <div class="add-habit">
+      <h3>Add A New Habit</h3>
+
+      <form id="habitForm">
+        <input
+          type="text"
+          id="habitInput"
+          placeholder="Enter your habit name..."
+          maxlength="50"
+        >
+        <button type="submit" class="add-btn">+ Add Habit</button>
+      </form>
+
+      <p class="emoji-label">Choose an emoji:</p>
+      <div class="emoji-picker" id="emojiPicker">
+        <button type="button" class="emoji active" data-emoji="💧">💧</button>
+        <button type="button" class="emoji" data-emoji="📚">📚</button>
+        <button type="button" class="emoji" data-emoji="🧘">🧘</button>
+        <button type="button" class="emoji" data-emoji="🚶">🚶</button>
+        <button type="button" class="emoji" data-emoji="🌙">🌙</button>
+        <button type="button" class="emoji" data-emoji="🏃">🏃</button>
+        <button type="button" class="emoji" data-emoji="🎯">🎯</button>
+        <button type="button" class="emoji" data-emoji="✍️">✍️</button>
+      </div>
+
+      <p id="message" class="message" aria-live="polite"></p>
+    </div>
+
+    <div class="habit-grid" id="habitGrid"></div>
+
+  </section>
+</main>
+
+<footer class="site-footer">
+  Built with the CodGen Frontend Internship |
+  <a href="https://codgen.in" target="_blank">codgen.in</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
